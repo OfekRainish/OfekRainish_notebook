@@ -28,3 +28,9 @@ The separation was performed **immediately at the desired sampling time point (2
 12. If needed, gently tap the vial on the bench to remove air bubbles before analysis.
 
 ## Media extraction for LC–MS
+1. Make a dilution of 1:1 media and 100% methanol.
+   * 500 µL media + 500 µL 100% methanol
+2. Centrifuge at **0°C, 20,000 × g for 20 min**.
+3. Take 800 µL of sup and place in clean eppendorf.
+4. Centrifuge at **0°C, 20,000 × g for 20 min**.
+5. place 600 µL in a glass vile, lable it, and store in -80 untill usage.
