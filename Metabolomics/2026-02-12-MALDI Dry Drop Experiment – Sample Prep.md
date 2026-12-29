@@ -1,5 +1,8 @@
 # MALDI Dry Drop Experiment – Sample Preparation Protocol
 
+> **Context.** This experiment was carried out but did not work out, and it was decided not to continue with it. The protocol is kept for reference; no data from it appears in the thesis.
+
+
 ## Experiment Goal
 The goal of this experiment is to identify compounds that:
 - Appear in *Paenibacillus dendritiformis* colonies exposed to surfactin but not in control colonies

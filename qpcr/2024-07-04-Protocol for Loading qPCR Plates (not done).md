@@ -1,5 +1,10 @@
 # Protocol for Loading qPCR Plates
 
+> **Context.** This work was done in 2024 as part of an attempt to run qPCR on *Paenibacillus dendritiformis*. The qPCR did not work out and no qPCR data appears in the thesis. The protocol is kept as documentation in case the attempt is repeated.
+>
+> The plate-loading step itself was never performed.
+
+
 This protocol outlines the steps to prepare stocks and load a qPCR plate for testing gene expression using SYBR Green and specific primers.
 
 ---

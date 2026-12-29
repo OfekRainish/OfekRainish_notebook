@@ -1,6 +1,9 @@
 
 # ISF: RNA-seq Analysis of *Paenibacillus dendritiformis* under Surfactin Exposure
 
+> **Context.** Produced for the ISF grant application, not for the thesis. Archived.
+
+
 This document explains and runs the RNA-seq analysis for four conditions:
 
 1. PD after 20h with surfactin  
@@ -194,3 +197,4 @@ pheatmap(heatmap_matrix,
          clustering_method = "complete")
 ```
 
+![timepoint ma plot](../images/isf/heat_map_go_terms.png)

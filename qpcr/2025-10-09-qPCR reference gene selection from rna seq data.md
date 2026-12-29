@@ -1,5 +1,8 @@
 # 📘 qPCR Reference Gene Selection from RNA-Seq Data
 
+> **Context.** This work was done in 2024 as part of an attempt to run qPCR on *Paenibacillus dendritiformis*. The qPCR did not work out and no qPCR data appears in the thesis. The protocol is kept as documentation in case the attempt is repeated.
+
+
 This R script identifies **stable genes** from RNA-Seq (DESeq2) results that can serve as **reference (normalization) genes** for qPCR validation.  
 The analysis was performed on *Paenibacillus dendritiformis* grown **with and without surfactin treatment**.
 

@@ -1,5 +1,8 @@
 # Protocol for cDNA Examination by PCR
 
+> **Context.** This work was done in 2024 as part of an attempt to run qPCR on *Paenibacillus dendritiformis*. The qPCR did not work out and no qPCR data appears in the thesis. The protocol is kept as documentation in case the attempt is repeated.
+
+
 ## Materials
 - cDNA of **Paenibacillus dendritiformis** and **Bacillus subtilis** (grown in liquid medium without special treatment)
 - RNA used for making cDNA (negative control without reverse transcriptase enzymes)

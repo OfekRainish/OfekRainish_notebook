@@ -1,5 +1,10 @@
 # Experimental Protocol: Evaluating the Effect of Surfactin on *Paenibacillus dendritiformis* Growth
 
+> **Scope.** Despite the file name, this post records all three attempts: the original, take two and take three.
+>
+> **Thesis figure.** Figure 4.1 was produced from take three.
+
+
 ## Goal
 To evaluate how different concentrations of surfactin (6.25 µM, 12.5 µM, 25 µM) affect the growth of *Paenibacillus dendritiformis* using a plate reader over a 67-hour period with hourly measurements. Ethanol effects are to be eliminated by ensuring equal bacterial volumes in each well.
 

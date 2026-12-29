@@ -1,5 +1,8 @@
 # Protocol: RNA Extraction for RNA-seq of *Paenibacillus dendritiformis* with and without Surfactin
 
+> **Thesis figure.** Figure 4.2 was produced from this experiment.
+
+
 ## Objective
 To extract RNA from *Paenibacillus dendritiformis* grown in exponential and stationary phases, with and without surfactin treatment, for RNA-seq sequencing.
 

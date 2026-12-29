@@ -1,4 +1,7 @@
 # cDNA Synthesis Protocol
+
+> **Context.** This work was done in 2024 as part of an attempt to run qPCR on *Paenibacillus dendritiformis*. The qPCR did not work out and no qPCR data appears in the thesis. The protocol is kept as documentation in case the attempt is repeated.
+
 Here we want to switch from RNA extraction to cDNA.
 we used two kits to test the efficiency of each of them.
 ## Kits Used

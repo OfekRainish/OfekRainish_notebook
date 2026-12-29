@@ -1,5 +1,8 @@
 # Protocol for Designing Primers for **Paenibacillus dendritiformis C454** Genes
 
+> **Context.** This work was done in 2024 as part of an attempt to run qPCR on *Paenibacillus dendritiformis*. The qPCR did not work out and no qPCR data appears in the thesis. The protocol is kept as documentation in case the attempt is repeated.
+
+
 ## Purpose
 This protocol outlines the steps for designing primers for genes in **Paenibacillus dendritiformis**, focusing on genes within biosynthetic gene clusters (BGCs) and physiological genes involved in various cellular functions.
 

@@ -1,4 +1,7 @@
 # RNA-Seq Differential Expression Analysis with DESeq2
+
+> **Superseded — December 2026.** This post documents the earlier DESeq2 analysis, which used a different model and included rRNA and tRNA genes. One rRNA gene alone carried 23% of the library and was what held the old ordination together. It has been replaced by the final downstream-analysis post in `rna sequencing and data analyzing/`. Kept as a record of what changed and why.
+
 For this stage i used R studios.
 ## 1. Set Working Directory and Load Data
 

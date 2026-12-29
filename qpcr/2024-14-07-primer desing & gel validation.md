@@ -1,5 +1,10 @@
 ## Primer Design for qPCR and Specificity Testing Using Gel Electrophoresis
 
+> **Context.** This work was done in 2024 as part of an attempt to run qPCR on *Paenibacillus dendritiformis*. The qPCR did not work out and no qPCR data appears in the thesis. The protocol is kept as documentation in case the attempt is repeated.
+>
+> Note: the date in the file name is malformed; this work was done on 14 July 2024.
+
+
 Primers were designed to target four natural substances produced by the bacterium *Paenibacillus dendritiformis* strain C454. The biosynthetic gene clusters (BGCs) of interest were identified using the antiSMASH tool. The primers were design to target core genes within the BGCs.
 
 ### 1. Primer Design

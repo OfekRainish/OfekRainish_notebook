@@ -1,5 +1,8 @@
 # Biofilm Formation Assay
 
+> **Context.** This experiment was carried out but did not work out, and it was decided not to continue with it. The protocol is kept for reference; no data from it appears in the thesis.
+
+
 ## Overview
 
 Biofilm formation was quantified using a crystal violet staining assay in 96-well microtiter plates.
